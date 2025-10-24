@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Web Design</title>
+
+  <style>
+    /* Reset default margins */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(90deg, #2979ff, #00bcd4);
+      color: #fff;
+    }
+
+    /* Navigation Bar */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 80px;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #d1f7ff;
+    }
+
+    .contact-link {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      border: 1px solid #fff;
+      padding: 8px 18px;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    .contact-link:hover {
+      background-color: #fff;
+      color: #00bcd4;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px 80px;
+      height: 85vh;
+    }
+
+    .hero-text {
+      max-width: 45%;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      line-height: 1.3;
+    }
+
+    .hero-text p {
+      font-size: 16px;
+      line-height: 1.7;
+      margin-bottom: 30px;
+      color: #e0f7fa;
+    }
+
+    .hero-text button {
+      background-color: #fff;
+      color: #00bcd4;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .hero-text button:hover {
+      background-color: #d1f7ff;
+    }
+
+    .hero-image img {
+      width: 450px;
+      max-width: 100%;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #d1f7ff;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 20px;
+      }
+
+      .hero-text {
+        max-width: 100%;
+      }
+
+      .hero-image img {
+        margin-top: 40px;
+      }
+
+      header {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <header>
+    <div class="logo">☰ Simple Web Design</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Service</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+    </nav>
+    <a href="#" class="contact-link">Contact Us</a>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Simple Web Design</h1>
+      <p>
+        We create modern, responsive, and user-friendly websites that bring your ideas to life. 
+        Let’s make your online presence powerful and beautiful.
+      </p>
+      <button>Portfolio</button>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://cdn-icons-png.flaticon.com/512/906/906343.png" alt="Web Design Illustration">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Simple Web Design | All rights reserved.
+  </footer>
+</body>
+</html>
